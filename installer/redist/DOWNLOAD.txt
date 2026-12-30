@@ -1,0 +1,3 @@
+AutoHotkey_2.0.31_setup.exe
+https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.31/AutoHotkey_2.0.31_setup.exe
+SHA-256 9224a3bd1757088320bf04c51efa43511160766bfee8d6555168293cd54b4c16

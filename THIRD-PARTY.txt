@@ -1,0 +1,34 @@
+UR02WIN R1.0 — third-party notices
+
+The PolyForm Noncommercial terms in LICENSE apply to original UR02WIN
+material only. They do not restrict AutoHotkey or other third-party works.
+Third-party names, marks and product imagery remain subject to the rights
+of their respective owners.
+
+AutoHotkey 2.0.31
+https://github.com/AutoHotkey/AutoHotkey/releases/tag/v2.0.31
+Copyright 2003-2009 Chris Mallett. Further credits include Steve Gray,
+the AutoIt Team and other contributors. See the upstream notices.
+The interpreter is distributed under GNU GPL version 2 or later.
+See GPL-2.0.txt and the original source files for terms and notices.
+AutoHotkey is provided without warranty.
+
+The Windows installer bundles the unmodified AutoHotkey setup executable.
+UR02WIN runs its separate .ahk scripts using that interpreter.
+
+AutoHotkey_2.0.31_setup.exe
+https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.31/AutoHotkey_2.0.31_setup.exe
+SHA-256 9224a3bd1757088320bf04c51efa43511160766bfee8d6555168293cd54b4c16
+
+Source package distributed alongside the installer in the same release
+AutoHotkey-2.0.31-source.zip
+
+Upstream source revisions
+https://github.com/AutoHotkey/AutoHotkey/tree/v2.0.31
+https://github.com/AutoHotkey/AutoHotkeyUX/tree/564053daee7b1e4073b3a778747fdc1ac8bd416a
+https://github.com/Lexikos/AutoHotkey-Release/tree/c7f2fea07d274c84563d4dd5013286dbeb5e1d79
+https://github.com/AutoHotkey/AutoHotkeyDocs/tree/c9c15a922fa91b69095e4d6225c6691c4d959175
+
+Inno Setup 6.7.4
+Copyright Jordan Russell and Martijn Laan. https://jrsoftware.org/isinfo.php
+The build uses Inno Setup to create the Windows installer.

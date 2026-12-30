@@ -1,0 +1,9 @@
+*.ahk -text
+*.iss -text
+*.ini -text
+*.xml -text
+*.cmd -text
+*.sh text eol=lf
+*.png binary
+*.bmp binary
+*.ico binary

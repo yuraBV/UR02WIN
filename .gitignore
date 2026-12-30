@@ -1,0 +1,9 @@
+installer/output/
+installer/redist/*.exe
+*.log
+*.pfx
+*.p12
+*.key
+UR02.ini
+UR02-report-*.txt
+Thumbs.db

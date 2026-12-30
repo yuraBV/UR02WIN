@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- UR02WIN remote: Home button in Kodi. UR02.ahk sends F12 in the Kodi profile.
+     - global: ActivateWindowAndFocus(10000,9000,0) = home window (10000) + first
+       item of the main menu (fixedlist 9000). Works from any other window.
+     - Home window: Kodi's ActivateWindowAndFocus is a no-op when the window is
+       already active, so on Home we override F12 with Back: from a widget
+       onback=9000 returns focus to the menu, whose onfocus clears listposition
+       (lands on the first menu item).
+     - Modal information and context windows: F12 = Back only exits the current
+       dialog. No second action is sent; the user chooses whether to press Home again.
+     Placed by UR02WIN-Setup into userdata\keymaps\.
+     Kodi loads keymaps at start (or press Ctrl+Shift+K → ReloadKeymaps). -->
+<keymap>
+  <global>
+    <keyboard>
+      <f12>ActivateWindowAndFocus(10000,9000,0)</f12>
+    </keyboard>
+  </global>
+  <Home>
+    <keyboard>
+      <f12>Back</f12>
+    </keyboard>
+  </Home>
+  <contextmenu>
+    <keyboard>
+      <f12>Back</f12>
+    </keyboard>
+  </contextmenu>
+  <movieinformation>
+    <keyboard>
+      <f12>Back</f12>
+    </keyboard>
+  </movieinformation>
+  <musicinformation>
+    <keyboard>
+      <f12>Back</f12>
+    </keyboard>
+  </musicinformation>
+</keymap>
